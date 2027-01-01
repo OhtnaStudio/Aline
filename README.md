@@ -32,11 +32,13 @@ qui ouvre sa définition dans votre navigateur. Surlignages et notes sont gardé
 
 <p align="center"><img src="captures/lecture_clair.png" alt="Deux pages d'un livre sur papier clair" width="860"></p>
 
-Le sommaire mène au chapitre voulu, et la recherche retrouve un mot dans tout le livre.
+Le sommaire du livre mène au chapitre voulu, et la recherche retrouve un mot dans tout le livre. Un clic sur un appel de note
+affiche la note sur place.
 
 <p align="center"><img src="captures/sommaire_sombre.png" alt="Le sommaire ouvert sur papier sombre" width="860"></p>
 
-Cinq tailles de texte, quatre polices (dont OpenDyslexic), papier clair, sépia ou sombre ; une ou deux pages.
+Cinq tailles de texte, cinq polices (dont OpenDyslexic), papier clair, sépia ou sombre ; une ou deux pages, écran large (F11),
+effet page tournée au choix.
 
 <p align="center"><img src="captures/confort_sepia.png" alt="Le panneau Confort de lecture sur papier sépia : taille, police, papier, pages" width="860"></p>
 
@@ -49,14 +51,14 @@ compressés en Huffman, le PDF et les bandes dessinées en images (CBZ) ne s'ouv
 
 - Windows : lancez `Aline.exe`. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur »,
   « Informations complémentaires » puis « Exécuter quand même ».
-- Ubuntu : `sudo apt install ./aline_1.1.0.a_all.deb`
+- Ubuntu : `sudo apt install ./aline_1.1.0.b_all.deb`
 
 Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/OhtnaStudio/Aline/releases/latest).
 
 ## Léger
 
-- Windows 10 ou 11 : un seul fichier d'environ 570 Ko, sans installation (.NET Framework 4.8, intégré à Windows).
-- Ubuntu : un paquet `.deb` d'environ 335 Ko (dépend de `python3-tk` ; `python3-pil.imagetk`, facultatif, pour la couverture).
+- Windows 10 ou 11 : un seul fichier d'environ 640 Ko, sans installation (.NET Framework 4.8, intégré à Windows).
+- Ubuntu : un paquet `.deb` d'environ 360 Ko (dépend de `python3-tk` ; `python3-pil.imagetk`, facultatif, pour la couverture).
 
 ## Vos données
 
